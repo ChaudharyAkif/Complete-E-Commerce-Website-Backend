@@ -41,7 +41,7 @@ export const registerController = async (req, res) => {
 export const loginController = async (req, res) => {
   try {
     const { email, password } = req.body;
-    console.log("this is ",req.body)
+    console.log("this is ", req.body)
     if (!email || !password) {
       return res.send({ message: "All fields are required" });
     }
@@ -62,7 +62,7 @@ export const loginController = async (req, res) => {
     });
     console.log("JWT Secret:", process.env.JWT_SECRET);
 
-    const { name, phone, address } = user;
+    const { name, phone, address, role } = user;
     res.status(200).send({
       success: true,
       message: "Login Successfully",
@@ -71,6 +71,7 @@ export const loginController = async (req, res) => {
         email,
         phone,
         address,
+        role
       },
       token,
     });
@@ -84,6 +85,10 @@ export const loginController = async (req, res) => {
   }
 };
 
+
 export const testController = async (req, res) => {
   res.send("Prodected Route");
 };
+
+
+

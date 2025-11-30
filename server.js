@@ -4,6 +4,7 @@ import morgan from "morgan";
 import connectDB from "./config/db.js";
 import authrouter from "./routes/authRoutes.js";
 import cors from "cors";
+import categoryroute from "./routes/categoryRoutes.js";
 env.config();
 let { PORT } = process.env;
 
@@ -17,6 +18,7 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api/vi/auth", authrouter);
+app.use("/api/vi/category", categoryroute);
 app.listen(PORT, () => {
   console.log(`server is runing on PORT ${PORT}`);
 });
