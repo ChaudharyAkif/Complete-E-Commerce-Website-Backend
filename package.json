@@ -1,0 +1,39 @@
+{
+  "name": "mern-stack-project",
+  "version": "1.0.0",
+  "description": "Mern stack E-Commerce Project",
+  "keywords": [
+    "mern-stack"
+  ],
+  "homepage": "https://github.com/ChaudharyAkif/E-commerce-Website-Adziyo#readme",
+  "bugs": {
+    "url": "https://github.com/ChaudharyAkif/E-commerce-Website-Adziyo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChaudharyAkif/E-commerce-Website-Adziyo.git"
+  },
+  "license": "ISC",
+  "author": "Muhammad Akif Hussain",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "client": "cd ../frontend && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "colors": "^1.4.0",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "framer-motion": "^12.23.24",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.0.0",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.11"
+  }
+}
